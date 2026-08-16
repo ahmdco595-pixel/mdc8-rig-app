@@ -6,6 +6,9 @@ workflows:
     environment:
       flutter: stable
     scripts:
+      - name: Create platform files
+        script: |
+          flutter create --platforms=android .
       - name: Get Flutter packages
         script: |
           flutter pub get
