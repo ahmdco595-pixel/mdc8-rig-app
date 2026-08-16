@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import '../models/mock_data.dart';
+import '../models/rig_models.dart';
 import '../theme/app_theme.dart';
 import '../widgets/common_widgets.dart';
 
